@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/logo.png" alt="YAFM logo" width="256" />
+  <img src="./assets/logo.png" alt="YAFM logo" width="256" />
 </p>
 
 <h1 align="center">YAFM</h1>
