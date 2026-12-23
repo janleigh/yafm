@@ -1,0 +1,55 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <g id="silhouette-icon">
+    <path d="M 97.16 235.78 L 89.53 177.93 L 109.41 175.31 L 117.03 233.16 L 97.16 235.78 Z M 47.80 135.04 L 71.49 131.92 L 97.18 164.35 L 98.36 164.17 L 114.04 126.32 L 138.04 123.16 L 110.56 184.13 L 90.69 186.75 L 47.80 135.04 Z"/>
+    <path d="M 137.95 230.12 L 165.88 122.32 L 188.33 119.96 L 238.21 219.59 L 216.61 221.86 L 185.19 155.60 L 180.12 143.52 L 178.96 143.65 L 176.50 156.51 L 159.55 227.86 L 137.95 230.12 Z M 184.31 200.20 L 182.43 182.25 L 206.61 179.71 L 214.88 196.99 L 184.31 200.20 Z M 156.05 203.17 L 160.41 184.56 L 182.43 182.25 L 184.31 200.20 L 156.05 203.17 Z"/>
+    <path d="M 261.00 224.00 L 282.91 222.01 L 279.28 182.17 L 313.14 179.09 L 311.33 159.17 L 277.47 162.25 L 275.30 138.35 L 321.11 134.18 L 319.11 112.27 L 251.39 118.44 Z"/>
+    <path d="M 356.88 225.37 L 347.92 122.82 L 372.83 120.64 L 406.35 190.31 L 407.50 190.19 L 428.41 115.77 L 453.48 113.59 L 462.44 216.14 L 443.26 217.80 L 438.83 167.26 L 438.47 150.11 L 437.32 150.21 L 417.18 220.09 L 402.15 221.42 L 370.03 156.10 L 368.88 156.20 L 371.51 173.14 L 375.93 223.71 L 356.88 225.37 Z"/>
+    <path d="M 157.53 327.15 C 206.43 287.25 306.37 256.19 381.71 294.34 C 410.88 308.72 427.95 319.94 436.12 327.87 C 428.67 336.49 411.81 351.04 383.08 367.95 C 312.15 409.72 210.89 389.28 158.65 352.88 C 131.12 376.18 98.04 398.81 72.02 393.50 C 61.79 391.18 70.30 375.16 85.20 357.93 C 95.75 346.42 95.43 339.07 84.83 328.48 C 69.45 313.49 60.49 298.23 71.36 294.07 C 94.94 285.68 128.99 306.29 157.53 327.15 Z"/>
+  </g>
+  <mask id="mask-y" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <path d="M 97.16 235.78 L 89.53 177.93 L 109.41 175.31 L 117.03 233.16 L 97.16 235.78 Z M 47.80 135.04 L 71.49 131.92 L 97.18 164.35 L 98.36 164.17 L 114.04 126.32 L 138.04 123.16 L 110.56 184.13 L 90.69 186.75 L 47.80 135.04 Z" fill="white" stroke="white" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  </mask>
+  <mask id="mask-a" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <path d="M 137.95 230.12 L 165.88 122.32 L 188.33 119.96 L 238.21 219.59 L 216.61 221.86 L 185.19 155.60 L 180.12 143.52 L 178.96 143.65 L 176.50 156.51 L 159.55 227.86 L 137.95 230.12 Z M 184.31 200.20 L 182.43 182.25 L 206.61 179.71 L 214.88 196.99 L 184.31 200.20 Z M 156.05 203.17 L 160.41 184.56 L 182.43 182.25 L 184.31 200.20 L 156.05 203.17 Z" fill="white" stroke="white" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  </mask>
+  <mask id="mask-m" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <path d="M 356.88 225.37 L 347.92 122.82 L 372.83 120.64 L 406.35 190.31 L 407.50 190.19 L 428.41 115.77 L 453.48 113.59 L 462.44 216.14 L 443.26 217.80 L 438.83 167.26 L 438.47 150.11 L 437.32 150.21 L 417.18 220.09 L 402.15 221.42 L 370.03 156.10 L 368.88 156.20 L 371.51 173.14 L 375.93 223.71 L 356.88 225.37 Z" fill="white" stroke="white" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  </mask>
+</defs>
+
+<!-- Layer 1: 3D Offset Drop Shadow -->
+<g transform="translate(7, 20)">
+  <use href="#silhouette-icon" fill="#0369A1" stroke="#0369A1" stroke-width="52" stroke-linejoin="round" stroke-linecap="round"/>
+  <use href="#silhouette-icon" fill="#7DD3FC" stroke="#7DD3FC" stroke-width="25" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+
+<!-- Layer 2: Front Die-Cut Sticker -->
+<g>
+  <use href="#silhouette-icon" fill="#38BDF8" stroke="#38BDF8" stroke-width="52" stroke-linejoin="round" stroke-linecap="round"/>
+  <use href="#silhouette-icon" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="25" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+
+<!-- Layer 3: Foreground Letters -->
+<path d="M 97.16 235.78 L 89.53 177.93 L 109.41 175.31 L 117.03 233.16 L 97.16 235.78 Z M 47.80 135.04 L 71.49 131.92 L 97.18 164.35 L 98.36 164.17 L 114.04 126.32 L 138.04 123.16 L 110.56 184.13 L 90.69 186.75 L 47.80 135.04 Z" fill="#00C950" stroke="#00C950" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 137.95 230.12 L 165.88 122.32 L 188.33 119.96 L 238.21 219.59 L 216.61 221.86 L 185.19 155.60 L 180.12 143.52 L 178.96 143.65 L 176.50 156.51 L 159.55 227.86 L 137.95 230.12 Z M 184.31 200.20 L 182.43 182.25 L 206.61 179.71 L 214.88 196.99 L 184.31 200.20 Z M 156.05 203.17 L 160.41 184.56 L 182.43 182.25 L 184.31 200.20 L 156.05 203.17 Z" fill="#F0B100" stroke="#F0B100" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 261.00 224.00 L 282.91 222.01 L 279.28 182.17 L 313.14 179.09 L 311.33 159.17 L 277.47 162.25 L 275.30 138.35 L 321.11 134.18 L 319.11 112.27 L 251.39 118.44 Z" fill="#111111" stroke="#111111" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 356.88 225.37 L 347.92 122.82 L 372.83 120.64 L 406.35 190.31 L 407.50 190.19 L 428.41 115.77 L 453.48 113.59 L 462.44 216.14 L 443.26 217.80 L 438.83 167.26 L 438.47 150.11 L 437.32 150.21 L 417.18 220.09 L 402.15 221.42 L 370.03 156.10 L 368.88 156.20 L 371.51 173.14 L 375.93 223.71 L 356.88 225.37 Z" fill="#0EA5E9" stroke="#0EA5E9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+
+<!-- Red wavy ribbon overlay across Y & A -->
+<g mask="url(#mask-y)">
+  <path d="M 22 182 Q 108 156 198 178 T 280 162 L 280 198 Q 196 178 122 204 T 22 208 Z" fill="#FB2C36"/>
+</g>
+<g mask="url(#mask-a)">
+  <path d="M 22 182 Q 108 156 198 178 T 280 162 L 280 198 Q 196 178 122 204 T 22 208 Z" fill="#FB2C36"/>
+</g>
+<!-- Gold sweeping arc overlay across M -->
+<g mask="url(#mask-m)">
+  <path d="M 326 184 Q 404 156 488 188 L 488 250 L 326 250 Z" fill="#F0B100"/>
+</g>
+
+<!-- Foreground Fish -->
+<path d="M 157.53 327.15 C 206.43 287.25 306.37 256.19 381.71 294.34 C 410.88 308.72 427.95 319.94 436.12 327.87 C 428.67 336.49 411.81 351.04 383.08 367.95 C 312.15 409.72 210.89 389.28 158.65 352.88 C 131.12 376.18 98.04 398.81 72.02 393.50 C 61.79 391.18 70.30 375.16 85.20 357.93 C 95.75 346.42 95.43 339.07 84.83 328.48 C 69.45 313.49 60.49 298.23 71.36 294.07 C 94.94 285.68 128.99 306.29 157.53 327.15 Z" fill="#111111"/>
+<path d="M 296.61 296.21 Q 304.27 334.55 321.50 370.63" fill="none" stroke="#FFFFFF" stroke-width="11.96" stroke-linecap="round"/>
+<circle cx="362.15" cy="320.97" r="10.81" fill="#FFFFFF"/>
+</svg>
