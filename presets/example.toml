@@ -1,0 +1,30 @@
+# Example YAFM community rod preset pack.
+# Copy this file, adjust the values for your rod or skin, and import it in YAFM
+# under Minigame -> Preset Packs (or fetch it from a raw URL).
+
+[pack]
+format_version = 1
+name = "Community Example"
+
+# Each preset lives under [presets.<id>].
+# <id> may only contain ASCII letters, digits, '_', or '-'.
+[presets.example_rod]
+label = "Example Rod"
+
+# Base rod behavior and minigame watcher to inherit.
+# Valid values:
+#   Default, AstraeusSerenade, BellonaWaraxe, BlackFairy, Dred, Dreambreaker,
+#   HalibutHarpoon, Nevermoor, Noiseform, Oppressor, Remembrance, Requiem,
+#   StellarwaveMelody, TryhardRod, Custom
+base_rod = "Default"
+
+# Colors use 0xRRGGBB hex integers. Multiple colors can be listed per array.
+fish_colors = [0x434B5B]
+fish_color_tolerance = 3
+
+bar_left_colors = [0xF1F1F1]
+bar_right_colors = [0xF1F1F1]
+bar_color_tolerance = 3
+
+arrow_colors = [0x848587]
+arrow_color_tolerance = 8
