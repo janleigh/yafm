@@ -59,7 +59,7 @@ The start/stop, reload, and exit hotkeys can be customized in the app.
 
 ## Rod Presets
 
-Community rod and skin preset packs are TOML files that define color targets, tolerances, and base rod behavior. See [presets/example.toml](presets/example.toml) for a working template.
+Community rod and skin preset packs are TOML files that define color targets, tolerances, base rod behavior, and optional capture areas. See [presets/example.toml](presets/example.toml) for a working template.
 
 ### Using a preset pack
 
@@ -76,7 +76,8 @@ After loading a pack, choose the preset from the **Preset Packs** dropdown to ap
 - `[pack]`: requires `format_version = 1` and a non-empty `name`.
 - `[presets.<id>]`: `<id>` may only use ASCII letters, digits, `_`, or `-`. Requires a non-empty `label`.
 - `base_rod`: built-in rod profile to inherit (defaults to `"Default"`).
-- Color arrays (`fish_colors`, `bar_left_colors`, `bar_right_colors`, and `arrow_colors`) use `0xRRGGBB` hex integers paired with their corresponding tolerance (`0` to `255`).
+- Color arrays (`fish_colors`, `bar_left_colors`, `bar_right_colors`, `arrow_colors`, and optional `indicator_colors`) use `0xRRGGBB` hex integers paired with their corresponding tolerance (`0` to `255`).
+- Optional fields: `play_minigame`, `indicator_colors`, `indicator_tolerance`, `[presets.<id>.bar_area]`, and `[presets.<id>.progress_area]` (normalized `0.0` to `1.0` coordinates with `left`, `top`, `right`, `bottom`).
 
 ### Sharing a preset
 

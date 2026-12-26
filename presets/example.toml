@@ -5,6 +5,7 @@
 [pack]
 format_version = 1
 name = "Community Example"
+# source_url = "https://raw.githubusercontent.com/janleigh/yafm/master/presets/example.toml"
 
 # Each preset lives under [presets.<id>].
 # <id> may only contain ASCII letters, digits, '_', or '-'.
@@ -28,3 +29,21 @@ bar_color_tolerance = 3
 
 arrow_colors = [0x848587]
 arrow_color_tolerance = 8
+
+# Optional: custom minigame indicator colors (e.g. Halibut note / indicator tracking).
+# indicator_colors = [0x324DEB]
+# indicator_tolerance = 45
+# play_minigame = false
+
+# Optional: normalized capture region overrides (0.0 to 1.0 relative to Roblox client area).
+# [presets.example_rod.bar_area]
+# left = 0.30
+# top = 0.84
+# right = 0.70
+# bottom = 0.87
+#
+# [presets.example_rod.progress_area]
+# left = 0.30
+# top = 0.89
+# right = 0.70
+# bottom = 0.91
