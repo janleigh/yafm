@@ -20,14 +20,12 @@
   <a href="#contributing">Contributing</a>
   &nbsp;·&nbsp;
   <a href="#license">License</a>
+  &nbsp;·&nbsp;
+  <a href="https://discord.com/invite/VXXGbUHzKC">Discord</a>
 </p>
 
 <p align="center">
   YAFM is a desktop macro for the Roblox game <b>Fisch</b>.
-</p>
-
-<p align="center">
-  <img src="./assets/preview.png" alt="YAFM desktop preview" width="800" />
 </p>
 
 ## Features
@@ -87,6 +85,7 @@ Copy [presets/example.toml](presets/example.toml), tune the colors and tolerance
 
 - **Bugs and feature requests**: [Open an issue](https://github.com/janleigh/yafm/issues)
 - **Community rod presets**: Copy [presets/example.toml](presets/example.toml), test your colors in-game, and open a pull request to add your pack under `presets/`.
+- **Discord server**: [Join the community](https://discord.com/invite/VXXGbUHzKC)
 
 ## License
 
