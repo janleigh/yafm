@@ -25,16 +25,16 @@
 </p>
 
 <p align="center">
-  YAFM is a desktop macro for the Roblox game <b>Fisch</b>.
+  YAFM is a <b>vision-only</b> desktop macro for the Roblox game <b>Fisch</b> (screen reading and standard mouse/keyboard input only, no memory reading or injection).
 </p>
 
 ## Features
 
-- Automatic casting, shaking, and reeling for the fishing minigame.
-- Built-in presets for popular rods, plus support for community rod and skin packs.
-- Save and switch between multiple profiles for different setups.
-- Live minigame preview and activity log so you can see what the macro is doing.
-- Customizable hotkeys and in-game keybinds.
+- Vision-only automation for casting, shaking, and reeling with adaptive minigame steering.
+- Built-in rod presets, skin support, and shareable community preset packs.
+- **Utilities:** Auto Totem, Auto Keeperbound, and Discord Webhooks.
+- Live status overlay (**Detailed** and **Simple**), activity log, and `F8` color snapshots.
+- Multiple profiles, customizable hotkeys, and built-in update checks.
 
 ## Getting Started
 
