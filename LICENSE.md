@@ -1,6 +1,6 @@
 # YAFM Proprietary License
 
-Copyright (c) 2026 janleigh and contributors
+Copyright (c) 2027 janleigh and contributors
 
 YAFM (Yet Another Fisch Macro) is made available under the following terms.
 This license applies only to YAFM material that its copyright holders are
